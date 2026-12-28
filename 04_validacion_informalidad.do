@@ -1,26 +1,4 @@
-* ------ibibioibihoiiihi-
-capture confirm file "scripts/01_descarga.do"
-if _rc {
-    display as error "Stata no esta en la carpeta del proyecto."
-    display as error "Usa Archivo > Cambiar directorio de trabajo y elige brecha_cusco."
-    exit 601-----------------------------------------------------
-* 04_validacion_informalidad.do
-* Compara nuestra regla con la variable oficial (ENAHO 2023)
-* Proyecto: brechas salariales de género e informalidad, Cusco
-* ------------------------------------------------------------
-version 16
-clear all
-set more off
-global llave "conglome vivienda hogar codperso"
-* Ubicarse en la carpeta del proyecto (rutas relativas)
-capture confirm file "scripts/01_descarga.do"
-if _rc capture cd ..
-capture confirm file "scripts/01_descarga.do"
-if _rc {
-    display as error "Stata no esta en la carpeta del proyecto."
-    display as error "Usa Archivo > Cambiar directorio de trabajo y elige brecha_cusco."
-    exit 601
-}
+
 
 * 1. Descargar la ENAHO 2023 (906 = código de la encuesta)
 cd "data_raw"
