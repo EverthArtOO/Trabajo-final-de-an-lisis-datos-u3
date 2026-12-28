@@ -1,4 +1,9 @@
-* ------------------------------------------------------------
+* ------ibibioibihoiiihi-
+capture confirm file "scripts/01_descarga.do"
+if _rc {
+    display as error "Stata no esta en la carpeta del proyecto."
+    display as error "Usa Archivo > Cambiar directorio de trabajo y elige brecha_cusco."
+    exit 601-----------------------------------------------------
 * 04_validacion_informalidad.do
 * Compara nuestra regla con la variable oficial (ENAHO 2023)
 * Proyecto: brechas salariales de género e informalidad, Cusco
